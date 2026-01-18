@@ -27,7 +27,7 @@ ml_alphas_jpmorgan/
 ├── requirements.txt
 ├── .gitignore
 ├── notebooks/
-│   ├── jpm_alpha_report.ipynb      # Main analysis notebook
+│   ├── jpm_alpha_report.ipynb            # Main analysis notebook
 │   └── jpm_alpha_report_new_lambda.ipynb # Lambda parameter sensitivity
 ├── data/
 │   └── README.md                         # Data sourcing instructions
@@ -82,12 +82,11 @@ print(f"Signal distribution: Long={sum(signal==1)}, Short={sum(signal==-1)}, Fla
 3. **Idiosyncratic Returns**: Regress out market + sector factors from each stock
 4. **Pair Selection**: Compute rolling correlations and cointegration tests on idiosyncratic returns
 5. **Signal Generation**: Calculate hedge ratio via OLS, form spread, compute z-score
-6. **Entry/Exit**: Enter when |z| > threshold, exit at mean reversion
+6. **Entry/Exit**: Enter when |z| > threshold or sign change, exit at mean reversion
 
 ## Notes & Limitations
 
 - **No live trading code**: This is a research/backtesting framework only
-- **Data not included**: Proprietary data excluded; see `data/README.md` for sourcing
 - **Transaction costs**: Not modeled in current implementation
 - **Survivorship bias**: Sample may contain survivorship bias depending on data source
 - **Parameter sensitivity**: Results sensitive to lookback window, z-score thresholds
