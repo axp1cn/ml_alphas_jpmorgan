@@ -10,7 +10,7 @@ A pairs trading strategy using cointegration-based signals and PCA-based market/
 - Basic risk checks (correlation persistence, hedge-ratio/beta stability out-of-sample)
 
 ## Contributors
-Sacha Boyer and Axel Pincon
+Sacha Boyer, Axel Pincon and Lucia Tan
 
 ## References
 - Avellaneda, Marco, and Jeong-Hyun Lee (2010), *Statistical Arbitrage in the U.S. Equities Market*
